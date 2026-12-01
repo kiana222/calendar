@@ -1,6 +1,6 @@
 {
   "class_name": "2026 级未来信息类 班级日历",
-  "updated_at": "2026-10-30T12:51:43.160Z",
+  "updated_at": "2026-12-01T08:14:17.824Z",
   "categories": [
     {
       "id": "all",
@@ -308,6 +308,45 @@
       "start_time": null,
       "end_time": "00:00",
       "id": "eedffef27e07542c68680a065517b6570",
+      "default_on": true,
+      "category": "study"
+    },
+    {
+      "title": "2026级本科生《军事理论》正式考试",
+      "category_ids": [
+        "study"
+      ],
+      "links": [
+        {
+          "label": "通知原文",
+          "url": "https://xgb.cqu.edu.cn/info/1024/5988.htm"
+        }
+      ],
+      "detail": "2026级本科生《军事理论》课正式考试时间为2026年12月4日0:00—12月7日24:00。考生须在规定时段内完成答题，超时提交或未在指定时间参与考试的，成绩按无效处理。考试具体要求（含答题流程、注意事项等）详见重庆大学党委学工部官方通知。",
+      "source": "重庆大学党委学工部",
+      "note": "考试具体要求含答题流程、注意事项等详见官方通知。",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-08",
+      "start_time": "00:00",
+      "end_time": "00:00",
+      "id": "e1217e1329c584d3f89d1003e905896da",
+      "default_on": true,
+      "category": "study"
+    },
+    {
+      "title": "2026级本科生《军事理论》补考",
+      "category_ids": [
+        "study"
+      ],
+      "links": [],
+      "detail": "补考时间为12月10日0:00—12月11日24:00。适用对象为未参加正考或正考成绩不合格的考生，仅可参与1次补考。补考合格者成绩按60分记载，补考不合格者按实际考试分数记载，其他要求与正考一致。",
+      "source": "",
+      "note": "",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-12",
+      "start_time": "00:00",
+      "end_time": "00:00",
+      "id": "e90dcce9ee7c44ccd8723a8c1bd4538b9",
       "default_on": true,
       "category": "study"
     }
