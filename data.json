@@ -1,6 +1,6 @@
 {
   "class_name": "2026 级未来信息类 班级日历",
-  "updated_at": "2026-12-01T13:35:27.403Z",
+  "updated_at": "2026-12-05T03:10:28.492Z",
   "categories": [
     {
       "id": "all",
@@ -504,6 +504,23 @@
       "start_time": null,
       "end_time": null,
       "id": "e4702aa6499e54e5b856624dee590b78c",
+      "default_on": true,
+      "category": "all"
+    },
+    {
+      "title": "2027年春季征兵报名及咨询",
+      "category_ids": [
+        "all"
+      ],
+      "links": [],
+      "detail": "2027年春季征兵已开始报名。国家和学校有多项优待政策支持大学生士兵，毕业班同学可重点关注。有参军想法、想了解体检要求、学业安排、优抚政策等信息可咨询。QQ咨询群：331529838（入群备注：姓名+学号+学院）；咨询电话：征兵办多杰老师023-65106356；现场咨询：A校园党委学工部301办公室。",
+      "source": "",
+      "note": "",
+      "start_date": "2026-12-05",
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "id": "efc491c0baa864c28ac73547e1ab7e0d8",
       "default_on": true,
       "category": "all"
     }
